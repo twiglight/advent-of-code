@@ -1,6 +1,3 @@
-from functools import reduce
-import operator
-
 class Day2:
     def _load_file(self, name: str) -> str:
         with open(name, "r") as file:
